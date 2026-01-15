@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - TechConnect 2026</title>
+    <link rel="stylesheet" href="eventpage.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">TechConnect 2026</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html#about">About</a></li>
+                    <li><a href="schedule.html">Schedule</a></li>
+                    <li><a href="register.html" class="active">Register</a></li>
+                </ul>
+                <a href="register.html" class="btn">Register Now</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="page-header">
+        <div class="container">
+            <h1>Register Now</h1>
+            <p>Join us for an unforgettable day of learning.</p>
+        </div>
+    </div>
+
+    <div class="container">
+        <form class="register-form" action="success.html" method="GET">
+
+            <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="Your Name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="+1 (555) 000-0000">
+            </div>
+
+            <div class="form-group">
+                <label>Ticket Type</label>
+                <div style="margin-top: 10px; color: var(--text-secondary);">
+                    <div>
+                        <input type="radio" id="full" name="ticket_type" value="full" checked>
+                        <label for="full" style="display:inline; font-weight:normal;">Full Access Pass</label>
+                    </div>
+                </div>
+                <div style="margin-top: 10px; color: var(--text-secondary);">
+                    <div>
+                        <input type="radio" id="student" name="ticket_type" value="student">
+                        <label for="student" style="display:inline; font-weight:normal;">Student Pass</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="comments">Comments / Dietary Restrictions</label>
+                <textarea id="comments" name="comments" rows="3" class="form-control"
+                    placeholder="Any special requirements?"></textarea>
+            </div>
+
+            <div class="form-group">
+                <div style="display: flex; gap: 10px; align-items: center;">
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms" style="display:inline; margin:0; font-weight:normal;">
+                        I agree to the <a href="terms.html" style="color: var(--accent-energy);">Terms and
+                            Conditions</a>
+                    </label>
+                </div>
+            </div>
+
+            <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Submit Registration</button>
+
+        </form>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 TechConnect. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
